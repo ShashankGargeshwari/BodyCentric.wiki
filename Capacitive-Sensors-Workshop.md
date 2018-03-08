@@ -13,4 +13,3 @@ Turns out the 5 Key Atmel can detect only one input at a time, so the inputs cou
 
 ## Implementation
 ### 9 KeyPad
-![Image of Yaktocat](https://photos.app.goo.gl/XgnGRGujkFBpr1dj1)
