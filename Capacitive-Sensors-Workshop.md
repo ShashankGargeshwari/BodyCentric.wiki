@@ -38,7 +38,7 @@ To experiment with novel body-level interactions, I decided to work with action-
 
 [![Setup for the Knee Sensing Game](https://img.youtube.com/vi/glkAKfya6SA/0.jpg)](https://www.youtube.com/watch?v=glkAKfya6SA)
 
-Calibrating the sensor while sitting at the chair gives it a good baseline to detect knees. Once this is done, raising one's leg onto their toes would trigger the sensor, so I could then go on and think of what sort of game such interactions would afford. I was using four sensing pads, so I decided the split them halfway to be activated by the left and the right led. the 2 sensors on either side allowed for 4 positions of the leg i.e. Not active, outermost position, innermost position and then midway.
+Calibrating the sensor while sitting at the chair gives it a good baseline to detect knees. Once this is done, raising one's leg onto their toes would trigger the sensor, so I could then go on and think of what sort of game such interactions would afford. I was using four sensing pads, so I decided the split them halfway to be activated by the left and the right knee. the 2 sensing pads on either side allowed for 4 positions of each leg i.e. Not active, outermost position, innermost position and then midway.
 
 As a vehicle for the interaction, I decided to repurpose an example used in Daniel Shiffman's book "Nature of Code". I tinkered with the code for their box2d collisions example and made a game where boxes are continuously spawned from the top and you have to raise your knees to create holes in the floor through which they can fall. An ideal version of this game would calculate how good you are at letting boxes through without having them touch the floor. Find the final result below 
 
