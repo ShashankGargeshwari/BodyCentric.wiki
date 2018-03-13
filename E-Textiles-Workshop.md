@@ -5,4 +5,4 @@ E-Textiles are textiles that can support and be part of electronic circuits that
 
 ## MultiMeter Test
 A multimeter was used to test the various resistance values of textiles when they were activated and not activated. The range of resistance used in the multimeter is also mentioned. 
-![ALT TEXT](https://github.com/ShashankGargeshwari/BodyCentric/blob/master/SpankMeter/WikiData/ResistanceMultimeterTests.png)
+![ALT TEXT](https://github.com/ShashankGargeshwari/BodyCentric/blob/master/SpankMeter/WikiData/ResistanceMultimeterTest.png)
