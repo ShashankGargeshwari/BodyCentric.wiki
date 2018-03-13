@@ -8,6 +8,8 @@ A multimeter was used to test the various resistance values of textiles when the
 ![ALT TEXT](https://github.com/ShashankGargeshwari/BodyCentric/blob/master/SpankMeter/WikiData/ResistanceMultimeterTests.png)
 
 ## Arduino Test
+NA :(
+
 ## Sensor Construction
 I constructed a pressure ring using Velostat. The ring was constructed by sandwiching a strip of Velostat between Conductive Tape and Foam. The small width meant that it can be wrapped around like a ring and activated by making a fist. In fact, the Resistance Values of Velostat were recorded using this apparatus. 
 
@@ -41,4 +43,8 @@ This utility is of course from the perspective of the end user, but what about t
 * They allow Makers to work with technology through known rhetorics (in this case, sewing)
 * They appeal to female audiences, who historically haven't shown much inclination towards cold tech.
 
-The two papers outline these facts by recognizing how the use of e-textiles have gotten a diverse crowd to get their hands dirty with electronincs and programming.  
+The two papers outline these facts by recognizing how the use of e-textiles have gotten a diverse crowd to get their hands dirty with electronics and programming. E-Textiles is also an interesting meeting ground between Art, Design, and Tech, with a little bit of each for everyone. This allows multiple points of entry into learning teach, like Designers learning about Programming and Electronic Engineers learning stitching and sewing. Having this middle ground allows a variety of folks with all sorts of tasted engage with each other in a community experience that the Maker movement is driving. 
+
+I personally loved the fact that I could make tech that is not merely a gadget, but something I could wear as well. It fuses my love for outrageous fashion and programming alike. I would love to take an e-textile kit back to Mom and see what she thinks of it. 
+
+Here's to a future where Grandmothers knit lovely Christmas sweaters for their kids, then infuse these sweaters with LEDs, Stretch Detectors and a dash of good old C to make something truly special. 
