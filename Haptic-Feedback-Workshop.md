@@ -9,7 +9,7 @@ For this workshop, we worked with an LRA haptic device and Adafruit's DRV2605L H
 ## Initial Setup 
 The Haptic Device, the Haptic Driver, and the Arduino Board were hooked up in the manner shown below. The wires on the Haptic Device were extended so as to make it easier to place on different parts of the body. 
 
-<a href="url"><img src="https://drive.google.com/uc?id=10zjgpU2Q8iVGYMUqC0fqotDTIOCi00RyZw" align="left" height="480" ></a>
+<a href="url"><img src="https://drive.google.com/uc?id=10zjgpU2Q8iVGYMUqC0fqotDTIOCi00RyZw" align="middle" height="480" ></a>
 
 ## External Anxiety
 I figured the vibration of the Haptic Device felt like a heartbeat. So, I wanted to see if I could simulate the feeling of a heartbeat by placing the Haptic Device on the chest right above where the heart is.    
