@@ -18,8 +18,10 @@ Out of the 128 effects offered by DRV2605L, Effect Number 10 (Double Click - 100
 Placing the Haptic Device over the chest and simulating the heartbeat within the range of 60 to 180 felt genuine. In fact, faster heart rates induced a slight sense of unease very similar to anxiety. Affect through physical stimulation if you will. 
 
 ## Hooking it up to processing
-To control the rate manually, I made a simple processing sketch that allows the setting of the heart rate with the use of a mouse pointer. It also displays the current heart rate. The sketch then outputs this heart rate to the Arduino Board over the Serial Connection. 
+To control the rate manually, I made a simple processing sketch that allows the setting of the heart rate with the use of a mouse pointer. The heart rate was mapped to the horizontal position of the mouse pointer. It also displays the current heart rate. The sketch then outputs this heart rate to the Arduino Board over the Serial Connection. 
 
 ## Final Output 
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/5yV0YiH6aSQ/0.jpg)](https://www.youtube.com/watch?v=5yV0YiH6aSQ)
 
+The video above shows the rudimentary setup that allows setting a heart rate to the haptic motor. The same pipeline can be used to control and coordinate the heart rate in other applications, including movies and video games, or even music. I plan on further expanding on this initial prototype and incorporate it in one of the previously mentioned media to determine its efficacy.
