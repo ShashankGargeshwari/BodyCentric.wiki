@@ -7,3 +7,17 @@ Any person undergoing anxiety or panic attacks will probably mention that their 
 ## Time Wench  + BPM
 To test the effectiveness of the concept, I hooked the BPM device to a game that Kristy Boyce and I had created for the Digital Games course. The game had elements of physical exertion, combat, and stress that lent itself very well to augmentation by the sensation of a heartbeat. The circuit was set up in the following fashion - 
  
+<a href="url"><img src="https://drive.google.com/uc?id=10zjgpU2Q8iVGYMUqC0fqotDTIOCi00RyZw" align="middle" height="480" ></a>
+
+## Variety
+There are certain key events in a game that are mapped to certain kinds of heartbeats. Remaining stationary maintains the heartbeat at a normal pace, while running increases it. The other situtations and their corresponding heart beats are as follows -
+* Walking - Normal Heartbeat / 70
+* Running - Fast Heartbeat / 110
+* Jumping - Strong Buzz
+* Punching - Strong Pulsating
+* Threw Dissertation - Strong Click
+* Kidnapped - Extremely Fast Heartbeat / 180
+* Death - No perceivable Heartbeat
+
+## Final Output 
+Taping the BPM device onto the chest while playing the game adds a whole new element of "sensing" in the game. For example, you can easily make out whether your character is running by visual inspection, but having that extra element of feeling a fast heartbeat validates the fact that you are running. This not only adds in a whole new level of immersion, it can almost be thought of some weird variation of proprioception. You are able to sense the game and the situation better in a completely novel way. Apart from gripes like no smoothing for heartbeat rate changes, and more tuned haptic feedback, BPM is a pioneer of sorts in simulating heartbeats to augment human affect and emotion. 
